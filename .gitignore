@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Linux user configuration
 .bashrc
 .bash_history
@@ -24,22 +25,56 @@
 # Python cache
 __pycache__/
 *.pyc
+=======
+# Python cache
+__pycache__/
+*.py[cod]
+>>>>>>> 6da90096ad866d336e3162fd841583bd27045b5d
 
 # Virtual environments
 venv/
 .venv/
+<<<<<<< HEAD
+=======
+env/
+>>>>>>> 6da90096ad866d336e3162fd841583bd27045b5d
 
 # Environment variables
 .env
 .env.*
 
+<<<<<<< HEAD
 # Logs and temporary files
 *.log
 logs/
 tmp/
 temp/
+=======
+# Jupyter Notebook
+.ipynb_checkpoint s/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+>>>>>>> 6da90096ad866d336e3162fd841583bd27045b5d
 
 # OS files
 .DS_Store
 Thumbs.db
+<<<<<<< HEAD
 
+=======
+desktop.ini
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.bak
+>>>>>>> 6da90096ad866d336e3162fd841583bd27045b5d
