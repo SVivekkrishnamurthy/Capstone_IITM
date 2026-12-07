@@ -6,7 +6,7 @@ from openai import OpenAI
 # 1. Configuration
 # --------------------------------------------------
 
-MODEL = "openai/gpt-oss-120b"
+MODEL = "gpt-4o-mini"
 
 SYSTEM_PROMPT = """
 You are a helpful AI assistant.
@@ -20,7 +20,7 @@ TEMPERATURE = 0
 # 2. Initialize OpenAI Client
 # --------------------------------------------------
 
-api_key = os.getenv("OPENAI_API_KEY")
+api_key = os.getenv("OPENAI_API_K EY")
 
 if not api_key:
     raise ValueError("OPENAI_API_KEY is missing")
