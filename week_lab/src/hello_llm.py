@@ -1,15 +1,12 @@
 
 import os
 from openai import OpenAI
-# from groq import Groq
 
 # --------------------------------------------------
 # 1. Configuration
 # --------------------------------------------------
 
-client = OpenAI()
-
-MODEL = "gpt-4o-mini"
+MODEL = "openai/gpt-oss-120b"
 
 SYSTEM_PROMPT = """
 You are a helpful AI assistant.
@@ -17,7 +14,7 @@ Answer accurately and clearly.
 If you are uncertain, acknowledge it.
 """
 
-TEMPERATURE = 0.7
+TEMPERATURE = 0
 
 # --------------------------------------------------
 # 2. Initialize OpenAI Client
